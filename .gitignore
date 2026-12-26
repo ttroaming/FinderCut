@@ -1,0 +1,7 @@
+.build/
+*.app
+.DS_Store
+.claude/
+# 本机用的小工具，与本项目无关
+Tools/
+zip-default
